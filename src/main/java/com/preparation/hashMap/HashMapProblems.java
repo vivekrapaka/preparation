@@ -22,6 +22,25 @@ public class HashMapProblems {
 		}
 	}
 	
+	public void frequencyCount() {
+		int[] arr = {1,2,2,3,1,2};
+		
+		HashMap<Integer, Integer> abc = new  HashMap<Integer, Integer>();
+		
+		for(int a : arr) {
+			if(abc.containsKey(a)) {
+				abc.put(a, abc.get(a)+1);
+			}else {
+				abc.put(a, 1);
+			}
+		}
+		
+		for(Entry<Integer, Integer> d : abc.entrySet()) {
+			System.out.println(d.getKey() + " " + d.getValue());
+		}
+		
+	}
+	
 	public void firstNonRepeatingCharacter() {
 		String str = "aabbcde";
 		char[] charArray = str.toCharArray();
@@ -90,10 +109,13 @@ public class HashMapProblems {
 		}
 	}
 	
+	
+	
 	public static void main(String[] args) {
 		HashMapProblems hmp = new HashMapProblems();
-//		hmp.countFrequency();
-		hmp.firstNonRepeatingCharacter();
+		hmp.countFrequency();
+	//	hmp.firstNonRepeatingCharacter();
+		hmp.frequencyCount();
 		System.out.println(Arrays.toString(hmp.twoSum()));
 	}
 }

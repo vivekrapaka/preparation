@@ -13,8 +13,6 @@ public class HashMapFoundation {
 		map1.put("Teja", 4);
 		map1.put("Avinash", 5);
 		map1.put("vivek", 6);
-		
-		
 		System.out.println(map1.get("vivek"));
 		
 		map.put(1, "vivek");
